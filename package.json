@@ -17,6 +17,7 @@
     "@11ty/eleventy-plugin-rss": "^2.0.4",
     "@resvg/resvg-js": "^2.6.2",
     "clean-css": "^5.3.3",
+    "markdown-it-footnote": "^4.0.0",
     "prettier": "^3.5.3",
     "satori": "^0.26.0"
   },
