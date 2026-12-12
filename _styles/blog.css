@@ -108,6 +108,52 @@ article.blog-post {
 	.post-body p {
 		margin: 0 0 1.4em;
 	}
+	/* The global `* { font-family; font-style; font-weight }` reset in
+	   base.css would otherwise turn these into upright Rubik. */
+	.post-body em,
+	.post-body i {
+		font-family: inherit;
+		font-style: italic;
+	}
+	.post-body strong,
+	.post-body b {
+		font-family: inherit;
+		font-weight: 600;
+	}
+	.post-body em strong,
+	.post-body strong em {
+		font-style: italic;
+		font-weight: 600;
+	}
+
+	/* Footnotes (markdown-it-footnote) */
+	.post-body .footnote-ref a,
+	.post-body .footnote-backref {
+		font-family: inherit;
+		text-decoration: none;
+	}
+	.post-body .footnote-ref {
+		font-family: "Newsreader", serif;
+		font-size: 0.7em;
+		line-height: 0;
+	}
+	.post-body hr.footnotes-sep {
+		border: none;
+		border-top: 1px solid light-dark(rgba(42, 38, 34, 0.12), rgba(255, 252, 240, 0.12));
+		margin: 2.4em 0 1.6em;
+	}
+	.post-body .footnotes-list {
+		padding-left: 1.4em;
+	}
+	.post-body .footnotes-list li,
+	.post-body .footnotes-list li p {
+		font-size: 16px;
+		line-height: 1.6;
+		color: light-dark(#544b3e, var(--flexoki-300));
+	}
+	.post-body .footnotes-list li p {
+		margin: 0 0 0.6em;
+	}
 	.post-body img {
 		width: 100%;
 		border-radius: 5px;
