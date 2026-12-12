@@ -44,6 +44,6 @@ I don't know what the solution is, and I'm sure one will arrive. Humans are pret
 
 So if you, like me, feel like there's a brick on the accelerator, know I see you. I'm not sure where this will take us long term. But the human spirit is indomitable; we continue to build cool, and interesting things, and we'll all be alright in the end.
 
-1. I do think I was right about that
-    
-2. which I still refuse to get a diagnosis for, much to the dismay of my doctor _and_ therapist
+[^1]: I do think I was right about that
+
+[^2]: which I still refuse to get a diagnosis for, much to the dismay of my doctor _and_ therapist
